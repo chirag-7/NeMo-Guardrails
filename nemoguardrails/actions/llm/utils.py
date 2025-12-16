@@ -162,7 +162,7 @@ async def llm_call(
         model_name: Optional model name for tracking
         model_provider: Optional model provider for tracking
         stop: Optional list of stop tokens
-        custom_callback_handlers: Optional list of callback handlers (ignored when streaming)
+        custom_callback_handlers: Optional list of callback handlers (not used when streaming; logging callbacks remain active)
         llm_params: Optional configuration dictionary to pass to the LLM (e.g., temperature, max_tokens)
         streaming_handler: Optional StreamingHandler to receive streaming chunks
 
